@@ -4,7 +4,7 @@ The "animated" background in OrbisPro is actually a running MP4 video that will 
 The BETA comes with 3 included background videos (1 with and 2 without audio).<br>
 The background sound is not disabled by default but you can mute it in the settings (System -> Audio -> Background Audio toggle OFF).
 
-You can set your own background video in the settings :
+### Set your own background video
 
 NOTE - Recommended codec: H264 - MPEG-4 AVC (.mp4)
 
