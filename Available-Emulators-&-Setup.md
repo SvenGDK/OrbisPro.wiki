@@ -1,6 +1,6 @@
 # Available Emulators & Setup
 
-Currently Available Emulators :
+### Currently Available Emulators
 
 - ePSXe (PS1)
 - PCSX2 (PS2)
@@ -34,7 +34,7 @@ Currently Available Emulators :
 NOTE: Only systems marked with a star * can be started within OrbisPro.<br>
 NOTE 2: OrbisPro does NOT provide BIOS files, so you will need to add them manually using the File Explorer.
 
-To setup PS3 & PS Vita emulators :
+### Setup PS3 & PS Vita Emulators
 
 1. Open Settings -> Emulators -> Setup Emulators
 2. Select the emulator you want to setup
